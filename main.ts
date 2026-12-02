@@ -5,7 +5,7 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
-const TEXT = `Air fryer (2026): a small countertop oven that blasted frozen potatoes with hot air until crisp, allowing households to insist, with a straight face, that dinner had been fried.`;
+const TEXT = `Wi-Fi router (2026): a blinking household shrine; when its lights faltered, the family performed the ancient rite of unplugging it, waiting ten seconds, and believing again.`;
 
 const points = [...TEXT].length;
 if (points < 1 || points > 280) {
